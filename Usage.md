@@ -150,19 +150,19 @@ LinearTimer has four states / statuses which may be retrieved by `.getState()` m
 
 **Pause, Resume and Reset**
 
-  ****Pause**** 
+**Pause**
 
 Pause may only be called when LinearTimer is in `ACTIVE` state. A call to this method in any other state will throw an `IllegalStateException`. Pausing the LinearTimer will stop the arc animation in its tracks and the counter as well, removing any callbacks registered. The user may access this feature by :  
 
         linearTimer.pauseTimer(); 
 
-****Resume**** 
+**Resume**
 
 Resume may be called when the timer is in `PAUSED` state. A call to this, like pause above, will throw an `IllegalStateException` if done in any other state. Resuming will re-register the callbacks & continue the arc animation where it left off. The user may resume by : 
 
         linearTimer.resumeTimer();  
 
-****Reset**** 
+**Reset**
 
 Reset is used to revert LinearTimer to it's original state (as it was in the `INITIALIZED` state). May only be called in `PAUSED` or `INITIALIZED` state or `IllegalStateException` will be thrown. The user may reset the LinearTimer by :  
 
