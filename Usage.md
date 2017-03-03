@@ -128,9 +128,9 @@ The user can choose to receive the time elapsed since the timer has started or t
 
 `updateInterval` is the duration after which `timerTick()` should get an update. This value should always be > 0.
 
-**Timer Status**  
+**Timer States**  
 
-LinearTimer has four states / statuses which may be retrieved by `.getState()` method. The states govern the program's flow and when features like `start`, `pause`, `resume` & `reset` may be accessed. The states are enumerated in `LinearTimerStatus` enum and each has its own integer representation.  
+LinearTimer has four states which may be retrieved by `linearTimer.getState()` method. The states govern the program's flow and when features like `start`, `pause`, `resume` & `reset` may be accessed. The states are enumerated in `LinearTimerStates` enum and each has its own integer representation.  
 
 * __INITIALIZED__ : The initialized state is when LinearTimer has not run even once and/or .reset() method was executed. Call .startTimer() to move into the active state.
 
